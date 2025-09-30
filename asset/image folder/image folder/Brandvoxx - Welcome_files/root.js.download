@@ -1,0 +1,37 @@
+let windowWidth = window.innerWidth;
+window.addEventListener('resize', function() {
+    windowWidth = window.innerWidth;
+});
+
+let lastScrollY = window.scrollY;
+const header = document.getElementById('main-header');
+
+window.addEventListener('scroll', () => {
+    
+    if (window.scrollY > lastScrollY) {
+        // Scrolling down
+        header.style.top = '-100px'; // Hide header (adjust height if needed)
+    } else {
+        // Scrolling up
+        header.style.top = '0';
+    }
+    lastScrollY = window.scrollY;
+});
+
+let nav_is_open = false;
+function toggleNav(){
+    if(nav_is_open){
+        $("header nav").slideUp();
+        $("header .mobile-menu .fa").removeClass("fa-times");
+        $("header .mobile-menu .fa").addClass("fa-bars");
+        nav_is_open = false;
+    }else{
+        $("header nav").slideDown();
+        $("header .mobile-menu .fa").removeClass("fa-bars");
+        $("header .mobile-menu .fa").addClass("fa-times");
+        nav_is_open = true;
+    }
+}
+
+
+AOS.init();

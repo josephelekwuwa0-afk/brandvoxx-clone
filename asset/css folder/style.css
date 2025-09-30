@@ -1,0 +1,385 @@
+* {
+  margin: 0;
+  padding: 0;
+  font-family: "Poppins", sans-serif;
+}
+.header {
+  display: flex;
+  height: 60px;
+  background-color: #511abc;
+  justify-content: space-around;
+  align-items: center;
+  padding-top: 5px;
+  padding-bottom: 5px;
+}
+.header img {
+  height: 90%;
+}
+.header .nav-list a {
+  text-decoration: none;
+  color: white;
+  margin-right: 20px;
+}
+.header .nav-list button {
+  width: 100px;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  background-color: orange;
+  color: white;
+  border: none;
+  border-radius: 10px;
+}
+
+.header .nav-list .active {
+  color: orange;
+}
+header .nav-list a:hover {
+  color: orange;
+}
+
+.hero {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  margin-top: 20px;
+}
+.hero .left {
+  width: 40%;
+}
+.hero .right {
+  width: 40%;
+}
+.hero .left h1 {
+  font-size: 40px;
+  line-height: 60px;
+  color: #260c58;
+  margin-bottom: 20px;
+}
+.hero .left p {
+  font-size: 15px;
+  color: #333333;
+  line-height: 25px;
+  margin-bottom: 20px;
+}
+.hero .left .input {
+  position: relative;
+}
+.hero .left .input input {
+  width: 100%;
+  height: 50px;
+  border: none;
+  border-radius: 10px;
+  padding-left: 10px;
+  box-shadow: 0 0 5px #888888;
+}
+.hero .left .input button {
+  position: absolute;
+  top: 5%;
+  right: 0%;
+  width: 150px;
+  height: 43px;
+  border: none;
+  border-radius: 10px;
+  background-color: #511abc;
+  color: white;
+}
+.hero .left .input button:hover {
+  background-color: orange;
+  color: #511abc;
+}
+.header .nav-list button:hover {
+  background-color: #260c58;
+}
+.hero .left .input img {
+  position: absolute;
+  top: -50px;
+  right: -50px;
+  width: 50px;
+}
+.hero .left .input span {
+  position: absolute;
+  top: -150px;
+  right: 60px;
+  width: 0100px;
+}
+.key {
+  padding: 30px;
+  background-color: #f5f5f5;
+}
+.key h1 {
+  color: #511abc;
+  text-align: center;
+  font-size: 25px;
+}
+.key h1 span {
+  color: orange;
+}
+.key .container {
+  display: flex;
+  margin-top: 20px;
+  justify-content: center;
+  color: #260c58;
+}
+.key .container .box {
+  margin-left: 20px;
+  padding: 20px;
+  background-color: white;
+  border-radius: 10px;
+  font-family: "Poppins", sans-serif;
+  font-size: 17px;
+  width: 300px;
+}
+.key .container .box h3 {
+  margin-bottom: 20px;
+}
+.key .container .box img {
+  margin-bottom: 20px;
+}
+.key2 h1 {
+  color: #511abc;
+  text-align: center;
+  font-size: 25px;
+}
+.key2 h1 span {
+  color: orange;
+}
+.key2 .container {
+  display: flex;
+  margin-top: 20px;
+  color: #260c58;
+}
+.key2 {
+  padding: 30px;
+  background-color: #f5f5f5;
+}
+.key2 .container .box {
+  margin-left: 70px;
+  padding: 50px;
+  justify-content: space-between;
+  margin-right: 20px;
+  align-items: end;
+}
+.why {
+  padding: 30px;
+}
+.why h1 {
+  text-align: center;
+  color: #511abc;
+  margin-bottom: 20px;
+}
+.why h1 span {
+  color: orange;
+}
+.why .container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.why .container .box {
+  width: 23%;
+  margin-right: 40px;
+}
+.why .container .box img {
+  width: 100%;
+}
+.why .container .box .reason {
+  margin-bottom: 50px;
+}
+.why .container .box .reason h4 {
+  font-size: 24px;
+  color: #260c58;
+  margin-bottom: 20px;
+}
+.why .container .box .reason p {
+  line-height: 24px;
+  color: #333333;
+}
+.what {
+  padding: 30px;
+  background-color: #f7f7f7;
+}
+.what h1 {
+  text-align: center;
+  color: #511abc;
+}
+.what h1 span {
+  color: orange;
+}
+.what .container {
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+}
+.what .container .box {
+  width: 45%;
+  display: flex;
+  align-items: center;
+  margin-right: 10px;
+}
+.what .container .box .logo {
+  width: 30%;
+  background-color: white;
+  box-shadow: 0 0 5px #888888;
+  display: flex;
+  justify-content: space-around;
+  padding: 20px;
+  margin-right: 20px;
+}
+.what .container .box .logo .right {
+  width: 30%;
+  display: flex;
+  align-items: center;
+}
+.what .container .box .logo .right img {
+  width: 100%;
+}
+.what .container .box .text {
+  width: 50%;
+}
+.what .container .box .logo .left h2 {
+  color: #260c58;
+  margin-bottom: 20px;
+}
+.what .container .box .logo .left p {
+  font-size: 18px;
+  margin-bottom: 20px;
+}
+.what .container .box .logo .left .icon i {
+  font-size: 15px;
+  color: orange;
+}
+.our {
+  padding: 30px;
+}
+.our h1 {
+  text-align: center;
+  color: #511abc;
+  margin-bottom: 20px;
+}
+.our h1 span {
+  color: orange;
+}
+.our .container {
+  padding: 20px;
+}
+.our .container .box {
+  width: 80%;
+  margin: auto;
+  display: flex;
+  box-shadow: 0 0 5px #888888;
+  margin-bottom: 20px;
+  padding: 20px;
+}
+.our .container .box h4 {
+  color: #260c58;
+  margin-bottom: 10px;
+  font-size: 23px;
+}
+.our .container .box p {
+  line-height: 20px;
+}
+.our .container .box img {
+  width: 55%;
+}
+.our .container .box .text {
+  margin-top: 110px;
+  margin-left: 30px;
+}
+.our .container .box button {
+  width: 150px;
+  height: 43px;
+  border: none;
+  border-radius: 10px;
+  background-color: #511abc;
+  color: white;
+  margin-top: 10px;
+}
+.grow {
+  padding: 30px;
+  background-color: #f5f5f5;
+}
+.grow h1 {
+  color: #511abc;
+  text-align: center;
+  margin-bottom: 20px;
+}
+.grow h1 span {
+  color: orange;
+}
+.grow .container {
+  display: flex;
+  margin-top: 20px;
+  justify-content: center;
+  padding: 50px;
+}
+.grow .container .box {
+  margin-left: 20px;
+  padding: 50px;
+  background-color: white;
+  border-radius: 10px;
+  font-family: "Poppins", sans-serif;
+  font-size: 17px;
+  width: 300px;
+}
+.grow .container .box h4 {
+  margin-bottom: 20px;
+  color: #260c58;
+  font-size: 20px;
+}
+.grow .container .box p {
+  color: #333333;
+  text-align: center;
+  line-height: 25px;
+}
+.grow .container .box .icon {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+.grow .container .box .icon i {
+  background-color: #511abc;
+  color: orange;
+  padding: 20px;
+  border-radius: 40px;
+  font-size: 20px;
+}
+.grow .container .box .icon span {
+  position: absolute;
+  top: -10px;
+  left: 60px;
+  background-color: orange;
+  color: white;
+  padding: 2px 5px;
+  border-radius: 20px;
+}
+.grow .container .box h4 {
+  color: #511abc;
+  text-align: center;
+  margin-bottom: 10px;
+}
+.pack h1 {
+  color: #511abc;
+  text-align: left;
+  margin-top: 20px;
+  margin-left: 100px;
+}
+.pack h1 span {
+  color: orange;
+}
+.pack .container {
+  display: flex;
+  margin-top: 20px;
+  justify-content: space-between;
+  padding: 70px;
+}
+.pack .container .box {
+  margin-left: 20px;
+  padding: 20px;
+  background-color: white;
+  box-shadow: 0 0 5px #888888;
+  border-radius: 10px;
+  font-family: "Poppins", sans-serif;
+  font-size: 15px;
+}
